@@ -4,119 +4,219 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Juaneri · Apps hechas en Colombia</title>
-<meta name="description" content="Juaneri es una empresa personal dedicada a crear aplicaciones web y móviles sencillas que resuelven problemas del día a día.">
+<meta name="description" content="Juaneri es un estudio independiente que crea apps web y móviles sencillas para el día a día: SplitLuka$ para dividir gastos, MyLuka$ para el flujo de caja del hogar y GymTrack para entrenar.">
+<meta name="theme-color" content="#12182e">
+<meta property="og:title" content="Juaneri · Apps hechas en Colombia">
+<meta property="og:description" content="SplitLuka$, MyLuka$ y GymTrack: apps sencillas que ordenan la vida diaria.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://juaneri.com/">
+<meta property="og:image" content="https://juaneri.com/img/proto-grupo.webp">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&family=Nunito:wght@900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=DM+Sans:wght@400;500;700&family=Nunito:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap nav">
-    <a class="brand" href="/"><span class="wm-a">Juan</span><span class="wm-b">eri</span></a>
+
+<header class="bar" id="bar">
+  <div class="in">
+    <a class="logo" href="/" aria-label="Juaneri, inicio"><span class="a">Juan</span><span class="b">eri</span></a>
     <nav aria-label="Principal">
       <a href="#apps">Apps</a>
+      <a href="#splitlukas">SplitLuka$</a>
+      <a href="#myluka">MyLuka$</a>
       <a href="#nosotros">Nosotros</a>
-      <a href="#contacto">Contacto</a>
+      <a class="cta" href="#contacto">Hablemos</a>
     </nav>
   </div>
-  <div class="wrap hero">
-    <div class="eyebrow">Estudio independiente de apps</div>
-    <h1>Creamos apps que ordenan la vida diaria</h1>
-    <p>Juaneri es una empresa personal dedicada a diseñar y desarrollar aplicaciones web y móviles: finanzas, entrenamiento y cuentas entre amigos, hechas en Colombia y pensadas para Latinoamérica.</p>
-    <div class="actions">
-      <a class="btn primary" href="#apps">Ver nuestras apps</a>
-      <a class="btn ghost" href="#contacto">Hablemos</a>
+</header>
+
+<div class="hero">
+  <div class="glow" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="pill"><b>NUEVO</b> MyLuka$ ya está en la App Store</span>
+      <h1>Apps que ordenan
+        <span class="rotor" aria-hidden="true"><span class="on">tus cuentas.</span><span>tu mes.</span><span>tu entreno.</span></span>
+        <span class="sr">tus cuentas, tu mes y tu entreno.</span>
+      </h1>
+      <p class="lead">Juaneri es un estudio independiente de Colombia. Diseñamos y construimos apps web y móviles sencillas para la plata y el día a día, pensadas para Latinoamérica.</p>
+      <div class="actions">
+        <a class="btn primary" href="#apps">Ver nuestras apps <span class="arr">→</span></a>
+        <a class="btn ghost" href="#contacto">Escríbenos</a>
+      </div>
+      <ul class="facts">
+        <li><strong>3</strong>apps propias</li>
+        <li><strong>3</strong>idiomas: ES · EN · PT</li>
+        <li><strong>iPhone · Web</strong>y Android muy pronto</li>
+      </ul>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="phone p1"><img src="img/proto-grupo.webp" alt="" width="540" height="1169"></div>
+      <div class="phone p2"><img src="img/myluka-mes.webp" alt="" width="540" height="1168"></div>
+      <div class="chip c1"><img src="img/splitlukas-icon.png" alt=""><span>SplitLuka$<small>Divide gastos en grupo</small></span></div>
+      <div class="chip c2"><img src="img/mylukas-icon.png" alt=""><span>MyLuka$<small>Flujo de caja del hogar</small></span></div>
     </div>
   </div>
-</header>
+</div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>Divide gastos sin peleas</span><span>Flujo de caja del hogar</span><span>Recordatorios a las 8 a. m.</span><span>Pagos locales</span><span>Rutinas de gimnasio</span><span>Hecho en Colombia</span>
+    <span>Divide gastos sin peleas</span><span>Flujo de caja del hogar</span><span>Recordatorios a las 8 a. m.</span><span>Pagos locales</span><span>Rutinas de gimnasio</span><span>Hecho en Colombia</span>
+  </div>
+</div>
 
 <main>
   <section id="apps">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Nuestras apps</h2>
-        <p>Cada app nace de un problema real: cuánto le debo a quién, cómo va mi plata este mes, cómo voy en el gimnasio.</p>
+      <div class="head reveal">
+        <div><span class="kicker">Nuestras apps</span><h2>Problemas reales, apps sencillas.</h2></div>
+        <p>Cada app nace de una pregunta de todos los días: ¿cuánto le debo a quién?, ¿cómo va la plata de la casa este mes?, ¿cómo voy en el gimnasio?</p>
       </div>
-      <div class="apps">
-        <article class="app">
-          <div class="shot phones">
-            <img src="img/proto-bienvenida.webp" alt="Pantalla de bienvenida de SplitLuka$" width="540" height="1169" loading="lazy">
-            <img src="img/proto-grupo.webp" alt="Grupo Viaje Cartagena con quién le debe a quién y la lista de gastos" width="540" height="1169" loading="lazy">
-            <img src="img/proto-saldar.webp" alt="Saldar cuentas con los pagos rápidos del país" width="540" height="1169" loading="lazy">
-          </div>
-          <div class="body">
-            <span class="tag live">Ya en App Store · Google Play muy pronto</span>
-            <h3>SplitLuka$</h3>
-            <p>Divide gastos con tu grupo de amigos: viajes, roomies, salidas. La app calcula quién le debe a quién, funciona en cualquier moneda y se salda con los pagos rápidos de cada país. En español, inglés y portugués.</p>
-            <ul>
-              <li>Grupos compartidos con código de invitación</li>
-              <li>Saldos en tiempo real y deudas simplificadas</li>
-              <li>Plan Standard gratis y Premium personal desde $6.658 al mes</li>
-            </ul>
-            <div class="actions">
-              <a class="btn dark" href="/splitlukas/">Conocer SplitLuka$</a>
-              <a class="btn primary" href="https://apps.apple.com/app/id6828172255">Descargar en App Store</a>
-              <a class="btn dark" href="https://splitlukas.expo.app">Probar la versión web</a>
-            </div>
-          </div>
-        </article>
 
-        <article class="app flip">
-          <div class="shot stack">
-            <figure><img src="img/cashflow-resumen.webp" alt="Resumen del mes en Juaneri Cash Flow con total de ingresos, egresos, saldo y gráficos" width="900" height="479" loading="lazy"><figcaption>Resumen del mes</figcaption></figure>
-            <figure><img src="img/cashflow-mes.webp" alt="Lista de egresos del mes: los pagados con el interruptor encendido y tachados, los pendientes con el interruptor apagado" width="900" height="479" loading="lazy"><figcaption>Egresos del mes: interruptor encendido = pagado, apagado = pendiente</figcaption></figure>
+      <div class="bento">
+        <a class="tile t-split reveal" href="#splitlukas">
+          <img class="icon" src="img/splitlukas-icon.png" alt="" width="56" height="56">
+          <span class="tag dim">Ya en App Store · Google Play muy pronto</span>
+          <h3>SplitLuka$</h3>
+          <p>Divide gastos con tus amigos, tu pareja o tus roomies. La app calcula quién le debe a quién y se salda con los pagos rápidos de cada país.</p>
+          <div class="shots">
+            <img src="img/proto-bienvenida.webp" alt="Bienvenida de SplitLuka$" width="540" height="1169" loading="lazy">
+            <img src="img/proto-grupo.webp" alt="Grupo con quién le debe a quién" width="540" height="1169" loading="lazy">
+            <img src="img/proto-saldar.webp" alt="Saldar cuentas con pagos locales" width="540" height="1169" loading="lazy">
           </div>
-          <div class="body">
-            <span class="tag private">Uso privado</span>
-            <h3>Juaneri Cash Flow</h3>
-            <p>Finanzas personales y en pareja: ingresos, egresos, ahorro efectivo y pagos pendientes de cada mes, con comparativos, consejos y exportación a Excel.</p>
-            <ul>
-              <li>Resumen mensual por persona y en conjunto</li>
-              <li>Cada movimiento con su interruptor: enciéndelo al pagar o recibir, apagado queda pendiente</li>
-              <li>Sugerencias para mejorar el ahorro</li>
-            </ul>
-            <p style="font-size:14px">Capturas con datos de ejemplo.</p>
-          </div>
-        </article>
+          <span class="go">Conocer SplitLuka$ <span>→</span></span>
+        </a>
 
-        <article class="app">
-          <div class="shot"><img src="img/gymtrack.webp" alt="Pantalla de inicio de GymTrack para elegir perfil de profesor o alumno" width="900" height="387" loading="lazy"></div>
-          <div class="body">
-            <span class="tag live">En línea</span>
-            <h3>GymTrack</h3>
-            <p>Seguimiento de entrenamientos para gimnasios y entrenadores personales, con perfiles para profesor y alumno.</p>
-            <ul>
-              <li>Rutinas y avances por alumno</li>
-              <li>Vista para el profesor y para el alumno</li>
-            </ul>
-            <div class="actions"><a class="btn dark" href="https://gymtrack-zeta.vercel.app/">Abrir GymTrack</a></div>
-          </div>
-        </article>
+        <a class="tile t-myluka reveal" href="#myluka">
+          <img class="icon" src="img/mylukas-icon.png" alt="" width="56" height="56">
+          <span class="tag green">Nuevo · Ya en App Store</span>
+          <h3>MyLuka$</h3>
+          <p>El flujo de caja mensual de tu hogar. Anotas una vez tus ingresos y gastos y cada mes solo marcas lo que ya pagaste.</p>
+          <span class="go">Conocer MyLuka$ <span>→</span></span>
+          <div class="peek"><img src="img/myluka-mes.webp" alt="Mes en MyLuka$ con ingresos marcados como recibidos" width="540" height="1168" loading="lazy"></div>
+        </a>
+
+        <div class="tile t-stat coral reveal">
+          <span class="big">3</span>
+          <div><p>idiomas en todas nuestras apps</p><div class="langs"><span>Español</span><span>English</span><span>Português</span></div></div>
+        </div>
+
+        <div class="tile t-stat mango reveal">
+          <span class="big">0</span>
+          <p>datos vendidos. Pedimos solo lo necesario y nunca lo compartimos con anunciantes.</p>
+        </div>
+
+        <a class="tile t-gym reveal" href="#gymtrack">
+          <span class="tag live">En línea</span>
+          <h3>GymTrack</h3>
+          <p>Rutinas y avances para gimnasios y entrenadores, con vista de profesor y de alumno.</p>
+          <span class="go">Ver GymTrack <span>→</span></span>
+        </a>
+
+        <div class="tile reveal">
+          <span class="kicker" style="margin:0">Hecho en Colombia</span>
+          <h3 style="font-size:28px">Pesos, Nequi y español natural desde el primer día.</h3>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="nosotros">
+  <div class="feature f-split" id="splitlukas">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Una empresa pequeña, con foco</h2>
-        <p>Juaneri es el proyecto personal de Juan Sebastián Falla. Diseñamos, construimos y mantenemos nuestras propias apps de principio a fin.</p>
+      <div class="card reveal">
+        <div class="text">
+          <span class="tag live">Ya en App Store · Google Play muy pronto</span>
+          <h2>Split<span class="acc">Luka$</span></h2>
+          <p>Viajes, apartamento, planes con amigos: cada uno anota lo que pagó y la app saca las cuentas. Funciona en cualquier moneda y en español, inglés y portugués.</p>
+          <ul class="points">
+            <li>Grupos compartidos con código de invitación</li>
+            <li>Saldos en tiempo real y deudas simplificadas al mínimo de pagos</li>
+            <li>Escaneo de recibos con IA y división por ítems</li>
+            <li>Plan Standard gratis y Premium personal desde $6.658 al mes</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://apps.apple.com/app/id6828172255">Descargar en App Store</a>
+            <a class="btn line" href="https://splitlukas.expo.app">Probar la versión web</a>
+            <a class="btn line" href="/splitlukas/">Más detalles</a>
+          </div>
+        </div>
+        <div class="gallery">
+          <img src="img/proto-inicio.webp" alt="Inicio de SplitLuka$ con tus grupos" width="540" height="1169" loading="lazy">
+          <img src="img/proto-grupo.webp" alt="Grupo con saldos y gastos" width="540" height="1169" loading="lazy">
+          <img src="img/proto-gasto.webp" alt="Agregar un gasto y dividirlo" width="540" height="1169" loading="lazy">
+        </div>
       </div>
+    </div>
+  </div>
+
+  <div class="feature f-myluka flip" id="myluka">
+    <div class="wrap">
+      <div class="card reveal">
+        <div class="text">
+          <span class="tag green">Nuevo · Ya en App Store</span>
+          <h2>My<span class="acc">Luka$</span></h2>
+          <p>El flujo de caja de tu hogar, sin hojas de cálculo. Ingresos y egresos ordenados por día de pago, un toque para marcar lo pagado y recordatorios para que nada se te pase.</p>
+          <ul class="points">
+            <li>Cada mes se crea solo copiando el anterior; tú solo marcas lo pagado</li>
+            <li>Mis Esporádicos: predial, SOAT, seguros, prima o matrícula llegan solos a su mes</li>
+            <li>Recordatorios a las 8 a. m. del día de cada pago</li>
+            <li>Resumen con gráficas, tasa de ahorro y Excel del mes o del año</li>
+            <li>Plan Hogar: hasta 5 personas, cada una decide quién ve o edita</li>
+          </ul>
+          <p class="mini">Tu primer mes es gratis y sin tarjeta. MyLuka$ no se conecta a tu banco ni mueve tu dinero.</p>
+          <div class="actions">
+            <a class="btn dark" href="https://apps.apple.com/app/id6832811791">Descargar en App Store</a>
+            <a class="btn line" href="https://mylukas.expo.app">Usarla en la web</a>
+          </div>
+        </div>
+        <div class="gallery">
+          <img src="img/myluka-resumen.webp" alt="Resumen de MyLuka$ con gráfica de egresos por categoría" width="540" height="1168" loading="lazy">
+          <img src="img/myluka-mes.webp" alt="Mes en MyLuka$ con recordatorio de las 8 a. m. e ingresos recibidos" width="540" height="1168" loading="lazy">
+          <img src="img/myluka-esporadicos.webp" alt="Esporádicos de MyLuka$ con lo que hay que apartar cada mes" width="540" height="1168" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="gymtrack" style="padding-top:0">
+    <div class="wrap">
+      <div class="gym reveal">
+        <div>
+          <span class="tag dim">En línea</span>
+          <h2 style="margin:14px 0 12px">GymTrack</h2>
+          <p>Seguimiento de entrenamientos para gimnasios y entrenadores personales: rutinas y avances por alumno, con una vista para el profesor y otra para el alumno.</p>
+          <div class="actions" style="margin-top:22px"><a class="btn light" href="https://gymtrack-zeta.vercel.app/">Abrir GymTrack <span class="arr">→</span></a></div>
+        </div>
+        <img src="img/gymtrack.webp" alt="Inicio de GymTrack para elegir perfil de profesor o alumno" width="900" height="387" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="about">
+    <div class="wrap">
+      <span class="kicker reveal">Nosotros</span>
+      <p class="statement reveal">Juaneri es el proyecto personal de Juan Sebastián Falla. Diseñamos, construimos y cuidamos nuestras apps <em>de principio a fin</em>.</p>
       <div class="values">
-        <div class="value"><h3>Problemas reales</h3><p>Partimos de situaciones cotidianas y las resolvemos con lo justo, sin funciones de relleno.</p></div>
-        <div class="value"><h3>Pensadas para Latam</h3><p>Pesos colombianos, pagos locales y español natural desde el primer día.</p></div>
-        <div class="value"><h3>Privacidad primero</h3><p>Pedimos solo los datos necesarios y nunca los vendemos.</p></div>
+        <div class="value reveal"><span class="n">01</span><h3>Problemas reales</h3><p>Partimos de situaciones cotidianas y las resolvemos con lo justo, sin funciones de relleno.</p></div>
+        <div class="value reveal"><span class="n">02</span><h3>Pensadas para Latam</h3><p>Pesos colombianos, pagos locales y español natural desde el primer día.</p></div>
+        <div class="value reveal"><span class="n">03</span><h3>Privacidad primero</h3><p>Pedimos solo los datos necesarios y nunca los vendemos.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="contacto">
+  <section id="contacto" style="padding-top:0">
     <div class="wrap">
-      <div class="contact">
+      <div class="cta reveal">
+        <div class="glow" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span class="kicker" style="color:var(--mango)">Contacto</span>
         <h2>¿Tienes una idea o una pregunta?</h2>
-        <p>Escríbenos y te respondemos personalmente.</p>
-        <div class="actions"><a class="btn primary" href="mailto:juan.falla.g@juaneri.com">juan.falla.g@juaneri.com</a></div>
+        <p>Escríbenos y te respondemos personalmente, normalmente en uno o dos días.</p>
+        <a class="btn light" href="mailto:juan.falla.g@juaneri.com">juan.falla.g@juaneri.com <span class="arr">→</span></a>
       </div>
     </div>
   </section>
@@ -124,9 +224,37 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Juaneri. Hecho en Colombia.</span>
-    <span><a href="/splitlukas/privacidad.html">Privacidad de SplitLuka$</a> · <a href="/splitlukas/soporte.html">Soporte</a></span>
+    <div class="cols">
+      <div><h4>SplitLuka$</h4><ul><li><a href="/splitlukas/">Conocer la app</a></li><li><a href="/splitlukas/privacidad.html">Privacidad</a></li><li><a href="/splitlukas/soporte.html">Soporte</a></li></ul></div>
+      <div><h4>MyLuka$</h4><ul><li><a href="https://mylukas.expo.app">Versión web</a></li><li><a href="https://mylukas.expo.app/legal/privacidad">Privacidad</a></li><li><a href="/mylukas/soporte.html">Soporte</a></li></ul></div>
+      <div><h4>GymTrack</h4><ul><li><a href="https://gymtrack-zeta.vercel.app/">Abrir GymTrack</a></li></ul></div>
+      <div><h4>Juaneri</h4><ul><li><a href="#nosotros">Nosotros</a></li><li><a href="mailto:juan.falla.g@juaneri.com">Contacto</a></li></ul></div>
+    </div>
+    <div class="wordmark" aria-hidden="true"><span class="a">Juan</span><span class="b">eri</span></div>
+    <div class="legal"><span>© 2026 Juaneri. Hecho en Colombia.</span><span>Apps para el día a día</span></div>
   </div>
 </footer>
+
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  var onScroll = function () { bar.classList.toggle('solid', window.scrollY > 40); };
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var words = document.querySelectorAll('.rotor > span');
+  if (!reduce && words.length) {
+    var i = 0;
+    setInterval(function () { words[i].classList.remove('on'); i = (i + 1) % words.length; words[i].classList.add('on'); }, 2400);
+  }
+
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
 </body>
 </html>
